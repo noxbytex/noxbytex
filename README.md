@@ -3,7 +3,7 @@
 </div>
  <div align="center">
 
-# Olá! Que bom ter você por aqui! 👋
+# Olá! Que bom ter você por aqui! 
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=8A7BFF&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+CODE+SPACE;SYSTEM+BOOTING.+.+.;EXPLORANDO+NOVAS+TECNOLOGIAS;TRANSFORMANDO+IDEIAS+EM+C%C3%93DIGOS" />
 
