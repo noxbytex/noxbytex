@@ -1,3 +1,6 @@
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:6A5ACD,100:00BFFF&section=header" />
+</div>
  <div align="center">
 
 # Olá! Que bom ter você por aqui! 👋
@@ -37,4 +40,7 @@ Sou estudante de **Desenvolvimento de Sistemas** e estou sempre buscando aprende
 
 **「 CODE • LEARN • CREATE • REPEAT 」**
 
+</div>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:6A5ACD,100:00BFFF&section=footer" />
 </div>
